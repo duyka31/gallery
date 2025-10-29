@@ -1,0 +1,35 @@
+header{
+    background-color: blue;
+    padding: 0 20px;
+    margin: 0;
+    text-align: center;
+}
+footer{
+    background-color: blue;
+    text-align: center;
+    padding: 0 20px;
+    margin-top: 50px;
+}
+.gallery{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+body{
+    background-color:gray;
+    margin: 0;
+    padding: 0;
+}
+a{
+  color: gold; 
+}
+ul{
+   list-style: none;
+}
+.nav-list{
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    gap: 30px;
+}
